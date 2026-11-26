@@ -19,7 +19,7 @@
 
 ### :man_technologist: About Me :
 ### Sathish Kumar Krishnan
-### Principal Mobile & Web Architect | Full-Stack Systems | Chennai, India
+### Senior/Staff Software Architect | Full-Stack Systems | Chennai, India
 
 Architecting high-availability cross-platform ecosystems, micro-frontend frameworks, and resilient edge-to-cloud applications for enterprise scale.
 
